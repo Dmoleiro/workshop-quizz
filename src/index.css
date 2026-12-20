@@ -1,17 +1,69 @@
 :root {
-  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
-  line-height: 1.5;
-  color: #111827;
-  background: #ffffff;
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
+  --color-accent: #2d6a4f;
+  --color-accent-soft: #e8f3ed;
+  --color-bg: #fdfbf8;
+  --color-bg-card: #ffffff;
+  --color-bg-warm: #faf3eb;
+  --color-border: #e8ddd2;
+  --color-border-soft: #f0e8df;
+  --color-brain: #f5e6d0;
+  --color-heart: #c94a4a;
+  --color-ink: #1a1a1a;
+  --color-ink-muted: #4a4a4a;
+  --color-ink-soft: #6b6b6b;
+  --color-primary: var(--color-heart);
+  --color-primary-hover: #b33e3e;
+  --font-body: 'Nunito', system-ui, -apple-system, sans-serif;
+  --font-display: 'Caveat', cursive;
+  --radius-full: 9999px;
+  --radius-lg: 1.25rem;
+  --radius-md: 0.75rem;
+  --radius-sm: 0.5rem;
+  --shadow-lg: 0 8px 32px rgb(26 26 26 / 0.1);
+  --shadow-md: 0 4px 16px rgb(26 26 26 / 0.08);
+  --shadow-sm: 0 1px 3px rgb(26 26 26 / 0.06);
+  --max-width: 72rem;
+  --header-height: 4.5rem;
+  --transition-base: 0.25s ease;
 }
 
 * {
   box-sizing: border-box;
 }
 
+html,
 body {
   margin: 0;
+  background-color: var(--color-bg);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  line-height: 1.5;
+  color: var(--color-ink);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
 }
